@@ -1,0 +1,30 @@
+{
+  "name": "cancel-without-pain-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT MCP server for verified direct subscription cancellation links, 2027 UK DMCC / US Reg E dispute scripts, and zero-OAuth inbox search queries.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "cancel-without-pain-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hitxueliang/cancel-without-pain-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "subscriptions",
+    "consumer-rights",
+    "reg-e",
+    "dmcc",
+    "privacy"
+  ]
+}
