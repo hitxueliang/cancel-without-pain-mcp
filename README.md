@@ -1,4 +1,5 @@
 # cancel-without-pain-mcp
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![AI Butler @hitxueliang](https://earnbutler.com/badge/hitxueliang.svg?style=shield)](https://earnbutler.com/@hitxueliang)
 
 A tiny, zero-dependency **MIT MCP (Model Context Protocol)** server giving Claude Desktop, Cursor, Windsurf, and local AI assistants instant access to:
 
